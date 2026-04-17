@@ -269,4 +269,287 @@
 
         .review-card {
             background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
-            border-left: 
+            border-left: 5px solid var(--gold);
+            padding: 35px;
+            border-radius: 0 20px 20px 0;
+            transition: transform 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateX(10px);
+        }
+
+        .stars {
+            color: var(--sunflower);
+            font-size: 1.4rem;
+            margin-bottom: 18px;
+            letter-spacing: 3px;
+        }
+
+        .review-text {
+            color: #e0e0e0;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        .reviewer-name {
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        .verified {
+            color: #4CAF50;
+            font-size: 0.85rem;
+            margin-left: 8px;
+        }
+
+        /* Shop Now Banner */
+        .shop-banner {
+            background: linear-gradient(90deg, var(--gold), var(--sunflower));
+            padding: 60px 20px;
+            text-align: center;
+            margin: 60px 0;
+        }
+
+        .shop-banner h2 {
+            color: #000;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .shop-banner p {
+            color: #222;
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .btn-dark {
+            display: inline-block;
+            background: #000;
+            color: var(--gold);
+            padding: 18px 50px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-dark:hover {
+            background: #222;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: #050505;
+            border-top: 3px solid var(--gold);
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 40px;
+        }
+
+        footer h3 {
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+
+        .social-links {
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            padding: 10px 20px;
+            border: 1px solid var(--gold);
+            border-radius: 30px;
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            color: #000;
+        }
+
+        footer p {
+            color: #555;
+            margin-top: 25px;
+            font-size: 0.95rem;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                padding: 40px 15px;
+                gap: 40px;
+            }
+            
+            .hero-left, .hero-right {
+                min-width: 100%;
+            }
+            
+            nav h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-right h2 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .stats {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>Polished & Posh</h1>
+        <p>Luxury Press-On Nails • Soft Girl Era • Baddie Approved 🌻</p>
+    </nav>
+
+    <!-- HERO: Left = Photo | Right = About Me -->
+    <section class="hero">
+        <div class="hero-left">
+            <!-- THIS IS HER PHOTO - MUST BE NAMED hero.jpg IN GITHUB -->
+            <img src="hero.jpg" alt="Polished & Posh Boutique">
+        </div>
+        
+        <div class="hero-right">
+            <h2>About Me</h2>
+            <p>Hey baddies! Welcome to <span class="highlight">Polished & Posh Boutique</span> — where luxury meets convenience and savings.</p>
+            
+            <p>I create <span class="highlight">handmade press-on acrylic nails</span> that give you the exact same salon-quality look (if not BETTER!) without the salon price tag or the hours of sitting in a chair.</p>
+            
+            <p>Why spend hundreds of dollars and waste half your day when you can get the same slay in <span class="highlight">5 minutes to apply</span> and <span class="highlight">5 minutes to remove</span>? Each set lasts up to <span class="highlight">6 uses</span> — that's saving you tons of money while keeping your nails fleeky 24/7.</p>
+            
+            <p>My vibe? <span class="highlight">Soft girl era</span> meets <span class="highlight">unstoppable baddie</span>. Sunflowers, black & gold, and pure luxury in every set. Handcrafted with love, made to make you feel expensive.</p>
+            
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="number">5 Min</span>
+                    <span class="label">To Apply</span>
+                </div>
+                <div class="stat-box">
+                    <span class="number">6x</span>
+                    <span class="label">Reusable</span>
+                </div>
+                <div class="stat-box">
+                    <span class="number">$$$</span>
+                    <span class="label">You Save</span>
+                </div>
+            </div>
+            
+            <a href="#products" class="btn">Shop The Collection</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <h2 class="section-title">The Collection</h2>
+    <section class="products" id="products">
+        <div class="product-card">
+            <div class="product-img">[Nail Set Image]</div>
+            <div class="product-info">
+                <h3>Sunflower Gold</h3>
+                <p>Hand-painted sunflower accents on nude base with gold foil details</p>
+                <div class="price">$45.00</div>
+                <a href="#" class="btn-small">Add to Cart</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">[Nail Set Image]</div>
+            <div class="product-info">
+                <h3>Baddie Blackout</h3>
+                <p>Glossy black coffin nails with 24k gold foil and rhinestone accents</p>
+                <div class="price">$40.00</div>
+                <a href="#" class="btn-small">Add to Cart</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">[Nail Set Image]</div>
+            <div class="product-info">
+                <h3>Soft Girl Pink</h3>
+                <p>Baby pink almond shape with 3D floral art and pearl details</p>
+                <div class="price">$42.00</div>
+                <a href="#" class="btn-small">Add to Cart</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">[Nail Set Image]</div>
+            <div class="product-info">
+                <h3>Luxury Gold Tips</h3>
+                <p>Classic French manicure with metallic gold tips and crystal accents</p>
+                <div class="price">$38.00</div>
+                <a href="#" class="btn-small">Add to Cart</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOP NOW BANNER (Like the Social Media Ad Style) -->
+    <section class="shop-banner">
+        <h2>Ready to Slay?</h2>
+        <p>Shop the collection now and get salon-quality nails in minutes!</p>
+        <a href="#products" class="btn-dark">Shop Now</a>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <h2 class="section-title">Baddie Reviews</h2>
+    <section class="reviews">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Literally better than my $200 salon set! Took 5 minutes to put on and lasted me 3 weeks straight. I'm obsessed!"</p>
+            <p class="reviewer-name">- Jasmine K. <span class="verified">✓ Verified Buyer</span></p>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"The quality is INSANE. I've reused my Sunflower Gold set 5 times already and it still looks brand new. Worth every penny!"</p>
+            <p class="reviewer-name">- Brianna M. <span class="verified">✓ Verified Buyer</span></p>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Finally press-ons that don't look cheap! The packaging alone made me feel like a queen. My nail tech is MAD I switched 😂"</p>
+            <p class="reviewer-name">- Taylor R. <span class="verified">✓ Verified Buyer</span></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Polished & Posh Boutique</h3>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">Facebook Business</a>
+        </div>
+        <p>Handmade with love • Black & Gold Luxury • Soft Girl Era 🌻</p>
+        <p style="margin-top: 15px; font-size: 0.85rem; color: #444;">© 2026 Polished & Posh Boutique. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
